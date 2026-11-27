@@ -77,7 +77,7 @@ O arquivo principal da documentação é `docs/index.html`.
 <!-- ADICIONAR PRINT DA DOCUMENTAÇÃO JAVADOC AQUI -->
 
 ![Documentação JavaDoc](prints/2-Javadocs.png)
-![Documentação JavaDoc](prints/3-Javadocs classe.png)
+![Documentação JavaDocs Classe](prints/3-Javadocs-Classe.png)
 
 ## 8. Repositório
 
