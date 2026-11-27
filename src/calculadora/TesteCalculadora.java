@@ -1,8 +1,4 @@
 package calculadora;
-
-
-import java.security.spec.RSAOtherPrimeInfo;
-
 public class TesteCalculadora {
     public static void main(String[] args) {
         //Instanciando nova calculadora.
