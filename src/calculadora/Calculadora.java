@@ -1,29 +1,34 @@
+
 package calculadora;
 
 public class Calculadora {
+    public double calc(int primeiroOperando, int segundoOperando, String operacao) {
 
-    //Retorno no tipo "double", pois nenhum tipo de retorno foi especificado pelo enunciado.
-    public double calc(int a, int b, String op) {
-        switch (op) {
+        switch (operacao) {
             case "+":
-                return a + b;
+                return primeiroOperando + segundoOperando;
 
             case "-":
-                return a - b;
+                return primeiroOperando - segundoOperando;
 
             case "*":
-                return a * b;
+                return primeiroOperando * segundoOperando;
 
             case "/":
-                //Caso a ou b sejam zero, retornar zero e printar erro.
-                if (b == 0) {
-                    System.out.println("Não se pode dividir por zero.");
-                    return 0;
-                }
-                return (double)a/(double)b;
+                return dividir(primeiroOperando, segundoOperando);
+
+            default:
+                System.out.println("Operação inválida");
+                return 0;
+        }
+    }
+    private double dividir(int dividendo, int divisor) {
+
+        if (divisor == 0) {
+            System.out.println("Não se pode dividir por zero.");
+            return 0;
         }
 
-        System.out.println("Operação inválida");
-        return 0;
+        return (double) dividendo / divisor;
     }
 }
