@@ -66,7 +66,7 @@ Foram realizados testes para verificar o funcionamento das operações matemáti
 
 <!-- ADICIONAR PRINT DA EXECUÇÃO DOS TESTES AQUI -->
 
-![Execução dos testes funcionais](prints/1-testes.png)
+![Execução dos testes funcionais](prints/1-Testes.png)
 
 ## 7. Documentação JavaDoc
 
